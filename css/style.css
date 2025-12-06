@@ -89,6 +89,12 @@ body {
   margin: 0;
   padding: 0;
 }
+.body-fndinner {
+  min-height: 100vh; /* full tinggi layar */
+  width: 100%; /* full lebar */
+  margin: 0;
+  padding: 0;
+}
 
 .body-inner {
   position: relative;
@@ -574,6 +580,56 @@ a[href^="tel"] {
 a[href^="tel"] {
   color: inherit;
   text-decoration: none;
+}
+/* ============================
+   PROFILE PAGE STYLES
+   ============================ */
+
+.profile-card {
+  background: #1f3c88;
+  border: 1px solid #2b3a67;
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+.profile-card1 {
+  background: #0d1b2a;
+  border: 1px solid #1b263b;
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+
+.profile-title {
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 15px;
+  color: #ffb600;
+  border-left: 5px solid #ffb600;
+  padding-left: 10px;
+}
+
+.profile-label {
+  font-weight: bold;
+  color: #ffb600;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.profile-value {
+  color: #f2f2f2;
+  margin-bottom: 12px;
+  display: block;
+}
+
+/* Admin Message Box */
+.admin-box {
+  background: #fff8e5;
+  border-left: 5px solid #ffb600;
+  padding: 15px;
+  border-radius: 6px;
+  color: #333;
+  margin-top: 10px;
 }
 
 /* Top Bar
